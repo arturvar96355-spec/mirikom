@@ -17,7 +17,7 @@ export const seriesLabel = (slug: string) => series.find((s) => s.slug === slug)
 
 export function buildBookingText(d: BookingData): string {
   const lines = [
-    "Заявка с сайта Mirikom",
+    "Заявка с сайта Nordwerk",
     d.series && `Серия: BMW ${seriesLabel(d.series)}`,
     d.year && `Год: ${d.year}`,
     d.mileage && `Пробег: ${d.mileage} км`,

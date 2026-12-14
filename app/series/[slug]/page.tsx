@@ -14,7 +14,7 @@ export const dynamicParams = false;
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const s = getSeries((await params).slug);
-  return { title: s ? `ТО BMW ${s.title} — Mirikom` : "Mirikom" };
+  return { title: s ? `ТО BMW ${s.title} — Nordwerk` : "Nordwerk" };
 }
 
 export default async function SeriesPage({ params }: { params: Promise<{ slug: string }> }) {

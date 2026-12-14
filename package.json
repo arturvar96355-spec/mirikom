@@ -1,12 +1,11 @@
 {
-  "name": "mirikom-concept",
+  "name": "nordwerk-concept",
   "version": "0.1.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "npx serve out",
-    "placeholders": "node scripts/placeholders.mjs",
     "typecheck": "tsc --noEmit",
     "perf": "node scripts/perf.mjs"
   },

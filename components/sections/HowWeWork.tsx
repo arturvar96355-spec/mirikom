@@ -94,7 +94,7 @@ function PhoneMock() {
     <div className="mt-auto pt-6">
       <div className="mx-auto w-full max-w-[260px] rounded-[22px] border border-line bg-graphite p-2 shadow-[0_20px_50px_rgba(0,0,0,0.5)]">
         <div className="rounded-[16px] bg-[#10151c] p-3">
-          <div className="mb-3 flex items-center gap-2 border-b border-line pb-2"><span className="grid h-6 w-6 place-items-center rounded-full bg-volt font-display text-[10px]">M</span><span className="text-xs text-chrome">Mirikom</span><span className="ml-auto font-mono text-[9px] text-mute">онлайн</span></div>
+          <div className="mb-3 flex items-center gap-2 border-b border-line pb-2"><span className="grid h-6 w-6 place-items-center rounded-full bg-volt font-display text-[10px]">M</span><span className="text-xs text-chrome">Nordwerk</span><span className="ml-auto font-mono text-[9px] text-mute">онлайн</span></div>
           <div className="max-w-[92%] rounded-xl rounded-tl-sm bg-steel p-2">
             <div className="grid aspect-[4/3] place-items-center rounded-md border border-dashed border-mute/50 bg-graphite/60 font-mono text-[9px] text-mute">[снимок — из отчёта]</div>
             <p className="mt-2 text-xs text-chrome">Вот что нашли: <span className="placeholder-chip text-[10px]">[…]</span></p>

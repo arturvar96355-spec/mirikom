@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/Button";
 import { Rich } from "@/components/ui/Rich";
 import { inputCls } from "@/components/ui/Field";
 
-export const metadata: Metadata = { title: "Styleguide — Mirikom" };
+export const metadata: Metadata = { title: "Styleguide — Nordwerk" };
 
 const colors = [["graphite", "#0B0D10"], ["steel", "#1A1F26"], ["line", "#2A313B"], ["chrome", "#D9DEE5"], ["mute", "#8A94A3"], ["volt", "#3D8BFF"], ["signal", "#FF5A1F"]];
 

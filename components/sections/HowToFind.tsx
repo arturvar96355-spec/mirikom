@@ -1,13 +1,11 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion, useInView } from "motion/react";
-import { ExternalLink, Navigation } from "lucide-react";
 import { route } from "@/content/copy";
 import { site } from "@/content/site";
 import { SectionHead } from "@/components/ui/SectionHead";
 import { Reveal } from "@/components/motion/Reveal";
 import { Rich } from "@/components/ui/Rich";
-import { Button } from "@/components/ui/Button";
 import { RouteMap } from "@/components/widgets/RouteMap";
 import { cn } from "@/lib/utils";
 
@@ -36,7 +34,7 @@ export function HowToFind({ standalone = false }: { standalone?: boolean }) {
             <div className="relative border border-line bg-graphite/70">
               {["left-0 top-0 border-l border-t", "right-0 top-0 border-r border-t", "left-0 bottom-0 border-b border-l", "right-0 bottom-0 border-b border-r"].map((c) => (<span key={c} aria-hidden className={`absolute z-10 h-3 w-3 border-volt ${c}`} />))}
               <RouteMap step={step} />
-              <p className="border-t border-line px-4 py-3 font-mono text-[11px] uppercase tracking-[0.14em] text-mute">Схема условная · <span className="placeholder-chip normal-case tracking-normal">[реальная схема двора — от клиента]</span></p>
+              <p className="border-t border-line px-4 py-3 font-mono text-[11px] uppercase tracking-[0.14em] text-mute">Схема условная · демо-пример</p>
             </div>
           </Reveal>
           <div className="lg:col-span-5">
@@ -68,10 +66,6 @@ export function HowToFind({ standalone = false }: { standalone?: boolean }) {
               })}
             </div>
             <p className="mt-5 text-sm text-chrome/75">Не нашли въезд — позвоните, подскажем: <a href={site.phoneHref} className="font-mono text-volt underline-offset-4 hover:underline">{site.phone}</a>. Парковка на территории есть.</p>
-            <div className="mt-4 flex flex-col gap-3 sm:flex-row">
-              <Button href={site.yandexMapsHref} external><ExternalLink size={16} /> Открыть в Яндекс Картах</Button>
-              <Button variant="ghost" href={site.yandexNavHref} external><Navigation size={16} /> Яндекс Навигатор</Button>
-            </div>
           </div>
         </div>
       </div>

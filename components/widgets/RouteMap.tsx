@@ -10,7 +10,7 @@ export const WAYPOINTS = [
 ] as const;
 const PATH = "M70 472 L366 472 L366 380 L452 380 L452 318";
 
-/** Условная схема двора: улица, ограда, здание, маршрут и маркер. Реальная схема — от клиента. */
+/** Условная схема двора: улица, ограда, здание, маршрут и маркер. Демо-схема. */
 export function RouteMap({ step }: { step: number }) {
   const path = useRef<SVGPathElement>(null);
   const car = useRef<SVGGElement>(null);
@@ -62,7 +62,7 @@ export function RouteMap({ step }: { step: number }) {
       <line x1="0" y1="430" x2="800" y2="430" stroke="#d9dee5" strokeOpacity=".35" />
       <line x1="0" y1="520" x2="800" y2="520" stroke="#d9dee5" strokeOpacity=".35" />
       <line x1="0" y1="475" x2="800" y2="475" stroke="#8a94a3" strokeOpacity=".5" strokeDasharray="18 14" />
-      <text x="700" y="508" textAnchor="end" fill="#8a94a3" style={{ font: "500 15px var(--font-plex-mono)", letterSpacing: ".16em" }}>МОЛОДОГВАРДЕЙСКАЯ УЛ.</text>
+      <text x="700" y="508" textAnchor="end" fill="#8a94a3" style={{ font: "500 15px var(--font-plex-mono)", letterSpacing: ".16em" }}>УЛ. ОБРАЗЦОВАЯ</text>
       {/* территория */}
       <path d="M250 430 L250 190 L610 190 L610 430" stroke="#8a94a3" strokeOpacity=".7" strokeDasharray="6 5" />
       <path d="M250 430 L330 430 M402 430 L610 430" stroke="#8a94a3" strokeOpacity=".7" />
@@ -70,8 +70,8 @@ export function RouteMap({ step }: { step: number }) {
       {/* здания во дворе */}
       <rect x="270" y="215" width="130" height="90" rx="4" fill={`url(#${hatch})`} stroke="#2a313b" />
       <rect x="410" y="215" width="170" height="104" rx="4" fill="rgba(61,139,255,0.12)" stroke="#3d8bff" />
-      <text x="495" y="258" textAnchor="middle" fill="#d9dee5" style={{ font: "500 26px var(--font-plex-mono)" }}>61с17</text>
-      <text x="495" y="288" textAnchor="middle" fill="#8a94a3" style={{ font: "400 14px var(--font-plex-mono)", letterSpacing: ".18em" }}>MIRIKOM</text>
+      <text x="495" y="258" textAnchor="middle" fill="#d9dee5" style={{ font: "500 26px var(--font-plex-mono)" }}>12с3</text>
+      <text x="495" y="288" textAnchor="middle" fill="#8a94a3" style={{ font: "400 14px var(--font-plex-mono)", letterSpacing: ".18em" }}>NORDWERK</text>
       <rect x="280" y="335" width="60" height="70" rx="3" fill={`url(#${hatch})`} stroke="#2a313b" />
       {/* ворота внутри */}
       <g stroke="#ff5a1f" strokeWidth="3"><path d="M428 372 L428 388 M476 372 L476 388" /></g>

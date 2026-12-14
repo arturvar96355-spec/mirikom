@@ -33,10 +33,10 @@ export function BrandBand() {
         <div className="lg:col-span-7">
           <Reveal><p className="eyebrow mb-4 flex items-center gap-3"><span className="text-volt">00</span><span className="h-px w-8 bg-line" />Специализация</p></Reveal>
           <h2 className="h-display text-[clamp(2.4rem,6vw,5.4rem)] text-chrome">
-            <SplitText as="span" inView text={typograph("BMW — наша работа с 2000 года")} accent="BMW" />
+            <SplitText as="span" inView text={typograph("BMW — наша работа с 2009 года")} accent="BMW" />
           </h2>
           <Reveal delay={0.15}>
-            <p className="mt-6 max-w-xl text-lg text-chrome/75">{typograph("Независимый сервис на Молодогвардейской. Диагностика, ТО, двигатель, КПП, ходовая, рулевое, электрика, кузов — для BMW всех серий.")}</p>
+            <p className="mt-6 max-w-xl text-lg text-chrome/75">{typograph("Независимый сервис на ул. Образцовой. Диагностика, ТО, двигатель, КПП, ходовая, рулевое, электрика, кузов — для BMW всех серий.")}</p>
           </Reveal>
           <Reveal delay={0.25} blur={false}>
             <ul className="mt-8 flex flex-wrap gap-2" aria-label="Серии BMW">

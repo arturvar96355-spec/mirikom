@@ -17,11 +17,11 @@ const plexMono = IBM_Plex_Mono({ subsets: ["latin", "cyrillic"], variable: "--fo
 
 export const metadata: Metadata = {
   metadataBase: new URL("http://localhost:3000"),
-  title: "Mirikom — сервис BMW с 2000 года, Кунцево",
-  description: "Чиним то, что нужно, — и объясняем почему. Независимый сервис BMW на Молодогвардейской, 61с17. Диагностика 6 000 ₽.",
+  title: "Nordwerk — сервис BMW с 2009 года",
+  description: "Чиним то, что нужно, — и объясняем почему. Независимый сервис BMW на ул. Образцовой, 12с3. Диагностика 6 000 ₽.",
   robots: { index: false, follow: false },
   icons: { icon: "/favicon.svg" },
-  openGraph: { title: "Mirikom — сервис BMW с 2000 года", description: "Чиним то, что нужно, — и объясняем почему.", images: ["/og.jpg"], locale: "ru_RU", type: "website" },
+  openGraph: { title: "Nordwerk — сервис BMW с 2009 года", description: "Чиним то, что нужно, — и объясняем почему.", images: ["/og.jpg"], locale: "ru_RU", type: "website" },
 };
 
 export const viewport: Viewport = { themeColor: "#0b0d10", width: "device-width", initialScale: 1 };
@@ -31,7 +31,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html lang="ru" className={`${tektur.variable} ${plex.variable} ${plexMono.variable}`}>
       <body>
         <meta name="robots" content="noindex, nofollow" />
-        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "AutoRepair", name: "Mirikom", telephone: site.phone, address: { "@type": "PostalAddress", streetAddress: "Молодогвардейская ул., 61с17", addressLocality: "Москва", addressCountry: "RU" }, foundingDate: "2000", aggregateRating: { "@type": "AggregateRating", ratingValue: site.rating.value, reviewCount: site.rating.count } }) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify({ "@context": "https://schema.org", "@type": "AutoRepair", name: "Nordwerk", telephone: site.phone, address: { "@type": "PostalAddress", streetAddress: "ул. Образцовая, 12с3", addressLocality: "Москва", addressCountry: "RU" }, foundingDate: "2009", aggregateRating: { "@type": "AggregateRating", ratingValue: site.rating.value, reviewCount: site.rating.count } }) }} />
         <BookingProvider>
           <LenisProvider>{children}</LenisProvider>
           <ScrollProgress />

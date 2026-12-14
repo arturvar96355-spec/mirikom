@@ -5,7 +5,7 @@ export type Series = {
   body: string; // тип кузова
 };
 
-const BODY_DEFAULT = "седан / купе / кроссовер [уточнить для серии]";
+const BODY_DEFAULT = "седан / купе / кроссовер";
 
 const mk = (slug: string, label: string, title: string, body = BODY_DEFAULT): Series => ({
   slug,
@@ -37,11 +37,11 @@ export const series: Series[] = [
 
 export const getSeries = (slug: string) => series.find((s) => s.slug === slug);
 
-// Единый перечень планового ТО; цены — заглушки (прайс от клиента).
+// Единый перечень планового ТО; цены — по запросу (демо).
 export const maintenance = [
-  { name: "Замена масла и масляного фильтра", price: "от [… ₽ — уточнить]" },
-  { name: "Воздушный и салонный фильтры", price: "от [… ₽ — уточнить]" },
-  { name: "Свечи зажигания", price: "от [… ₽ — уточнить]" },
-  { name: "Тормозная жидкость", price: "от [… ₽ — уточнить]" },
-  { name: "Проверка ходовой", price: "от [… ₽ — уточнить]" },
+  { name: "Замена масла и масляного фильтра", price: "по запросу" },
+  { name: "Воздушный и салонный фильтры", price: "по запросу" },
+  { name: "Свечи зажигания", price: "по запросу" },
+  { name: "Тормозная жидкость", price: "по запросу" },
+  { name: "Проверка ходовой", price: "по запросу" },
 ];

@@ -46,12 +46,12 @@ export function Hero() {
       <div aria-hidden className="absolute inset-x-0 bottom-0 h-[55%] bg-[radial-gradient(ellipse_60%_55%_at_70%_100%,rgba(61,139,255,0.22),transparent_70%)]" />
 
       <div className="container-x relative z-10 flex flex-1 flex-col justify-center pt-36 md:pt-40">
-        <div className="eyebrow mb-5 flex items-center gap-3"><span className="inline-block h-px w-10 bg-volt" />Кунцево · Молодогвардейская, 61с17</div>
+        <div className="eyebrow mb-5 flex items-center gap-3"><span className="inline-block h-px w-10 bg-volt" />Западный округ · ул. Образцовая, 12с3</div>
         <h1 className="h-display max-w-[16ch] text-[clamp(2.9rem,7.6vw,7.2rem)] text-chrome">
-          <SplitText text={typograph("Сервис BMW с 2000 года")} delay={0.05} accent="BMW" />
+          <SplitText text={typograph("Сервис BMW с 2009 года")} delay={0.05} accent="BMW" />
         </h1>
         <p style={{ animationDelay: ".35s" }} className="rise mt-6 max-w-xl text-lg text-chrome/80 md:text-xl">
-          {typograph("Чиним то, что нужно, — и объясняем почему. Молодогвардейская, 61с17")}
+          {typograph("Чиним то, что нужно, — и объясняем почему. ул. Образцовая, 12с3")}
         </p>
         <div style={{ animationDelay: ".5s" }} className="rise mt-8 flex flex-col gap-3 sm:flex-row">
           <Button size="lg" onClick={() => openBooking()}>Записаться на диагностику</Button>

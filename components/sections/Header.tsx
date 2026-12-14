@@ -29,7 +29,7 @@ export function Header() {
       <header className={`fixed inset-x-0 top-0 z-50 transition-[background-color,border-color] duration-500 ${scrolled || menu ? "bg-graphite/85 backdrop-blur-md border-b border-line/70" : "bg-transparent border-b border-transparent"} [transform:translateZ(0)]`}>
         <div className="container-x flex h-16 items-center justify-between gap-6 md:h-20">
           <a href="/" className="group flex flex-col leading-none">
-            <span className="font-display text-xl font-bold tracking-[0.14em] text-chrome md:text-2xl">MIRI<span className="text-volt">KOM</span></span>
+            <span className="font-display text-xl font-bold tracking-[0.14em] text-chrome md:text-2xl">NORD<span className="text-volt">WERK</span></span>
             <span className="mt-1 flex items-center gap-1.5 font-mono text-[10px] uppercase tracking-[0.2em] text-mute"><Roundel text={false} className="h-3.5 w-3.5" />{site.tagline}</span>
           </a>
           <nav aria-label="Основное" className="hidden items-center gap-8 lg:flex">

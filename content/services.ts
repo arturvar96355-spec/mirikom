@@ -5,10 +5,10 @@ export type ServiceGroup = {
   items: { name: string; price: string }[];
 };
 
-const TBD = "от [… ₽ — уточнить]";
+const TBD = "по запросу";
 const it = (...names: string[]) => names.map((name) => ({ name, price: TBD }));
 
-/** Перечень — из карточки на Яндекс Картах. Цены известны только две: диагностика и фильтр КПП. */
+/** Перечень (демо). Цены указаны только для двух позиций. */
 export const serviceGroups: ServiceGroup[] = [
   { id: "maintenance", title: "ТО и обслуживание", lead: "Плановое ТО, развал-схождение, шиномонтаж.", items: [
     { name: "Комплексная диагностика", price: "6 000 ₽" },
